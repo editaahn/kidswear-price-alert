@@ -46,3 +46,4 @@ python3 scripts/daily_history.py run
 - [데이터 모델](docs/DATA_MODEL.md)
 - [2026-12-10 가격 비교 샘플](samples/comparison.json)
 - [외부 상품 매칭 사용법](docs/MATCHING.md)
+- [공식 데이터 경로 확인 결과](docs/DATA_SOURCES.md)

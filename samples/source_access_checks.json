@@ -1,0 +1,50 @@
+{
+  "observed_on_kst": "2026-12-10",
+  "new_live_product_records": 0,
+  "probes": [
+    {
+      "provider": "coupang",
+      "purpose": "Unauthenticated product search access check",
+      "documentation": "https://partners.coupang.com/#help/open-api",
+      "url": "https://api-gateway.coupang.com/v2/providers/affiliate_open_api/apis/openapi/v1/products/search?keyword=%EC%95%95%EC%86%8C%EB%B0%94+AB2672SE05&limit=1",
+      "method": "GET",
+      "started_at": "2026-12-10T13:21:18.335906+00:00",
+      "finished_at": "2026-12-10T13:21:18.485528+00:00",
+      "execution_environment": {
+        "system": "Darwin",
+        "macos": "26.6.2"
+      },
+      "request_count": 1,
+      "authentication": "none",
+      "curl_exit_code": 0,
+      "http_status": 401,
+      "tls_verify_result": 0,
+      "response_bytes": 486,
+      "response_sha256": "5ffe9e8491f7bf6f7066e685b3525016b51fe46d4c46dc7c5926d4dc6193d523",
+      "result": "access_denied",
+      "product_response_verified": false
+    },
+    {
+      "provider": "danawa",
+      "purpose": "Local MCP connection check, before any product query",
+      "documentation": "https://mcp.ai.cowave.kr/docs",
+      "url": "https://mcp.ai.cowave.kr/mcp",
+      "method": "POST",
+      "started_at": "2026-12-10T13:21:18.335949+00:00",
+      "finished_at": "2026-12-10T13:21:18.416796+00:00",
+      "execution_environment": {
+        "system": "Darwin",
+        "macos": "26.6.2"
+      },
+      "request_count": 1,
+      "authentication": "none",
+      "curl_exit_code": 0,
+      "http_status": 403,
+      "tls_verify_result": 0,
+      "response_bytes": 146,
+      "response_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "result": "access_denied",
+      "product_response_verified": false
+    }
+  ]
+}

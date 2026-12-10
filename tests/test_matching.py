@@ -46,41 +46,18 @@ class MatchingTests(unittest.TestCase):
         self.assertEqual(len({t['sku'] for t in targets}), 10)
 
 
-class SearchTests(unittest.TestCase):
-    def test_missing_keys_make_no_requests(self):
-        with tempfile.TemporaryDirectory() as tmp, patch('scripts.search_naver.search') as fetch:
-            with self.assertRaises(ValueError):
-                run([{'sku': 'TEST'}], Path(tmp)/'result.json', None, None)
-            fetch.assert_not_called()
-
-    def test_api_limit_stops_and_preserves_partial_results(self):
-        target = {'sku': 'TEST', 'brand': '압소바'}
-        with tempfile.TemporaryDirectory() as tmp, patch('scripts.search_naver.time.sleep'), patch(
-            'scripts.search_naver.search', side_effect=[[], RuntimeError('API HTTP 429; stopped without retry')]
-        ) as fetch:
-            output = Path(tmp)/'result.json'
-            result = run([target]*3, output, 'test-id', 'test-secret')
-            self.assertEqual(fetch.call_count, 2)
-            self.assertEqual(result['status'], 'failed')
-            self.assertEqual(len(result['queries']), 1)
-            self.assertTrue(output.exists())
-            self.assertNotIn('test-secret', output.read_text())
-
-    def test_observations_are_not_overwritten(self):
-        with tempfile.TemporaryDirectory() as tmp, patch('scripts.search_naver.search') as fetch:
-            output = Path(tmp)/'result.json'
-            output.write_text('previous')
-            with self.assertRaises(ValueError):
-                run([{'sku': 'TEST'}], output, 'id', 'secret')
-            self.assertEqual(output.read_text(), 'previous')
-            fetch.assert_not_called()
-
-    def test_credentials_not_passed_as_process_arguments(self):
-        response = type('Response', (), {'returncode': 0, 'stdout': '{"items": []}\n200'})()
-        with patch('scripts.search_naver.subprocess.run', return_value=response) as execute:
-            search({'sku': 'TEST', 'brand': '압소바'}, 'test-id', 'test-secret')
-            self.assertNotIn('test-secret', str(execute.call_args.args))
-            self.assertIn('test-secret', execute.call_args.kwargs['input'])
+class RetiredSearchTests(unittest.TestCase):
+    def test_retired_search_makes_no_network_requests_or_output_changes(self):
+        with tempfile.TemporaryDirectory() as tmp, patch('subprocess.run') as execute:
+            output = Path(tmp)/'existing.json'
+            output.write_text('previous observation')
+            for operation, args in ((search, ({'sku': 'TEST'}, 'id', 'secret')),
+                                    (run, ([{'sku': 'TEST'}], output, 'id', 'secret'))):
+                with self.subTest(operation=operation.__name__):
+                    with self.assertRaisesRegex(RuntimeError, 'ended on 2026-07-31'):
+                        operation(*args)
+            self.assertEqual(output.read_text(), 'previous observation')
+            execute.assert_not_called()
 
 
 if __name__ == '__main__':
