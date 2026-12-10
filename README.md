@@ -6,7 +6,7 @@
 
 - 해피랜드몰 압소바 상품 20개 기준 정보 수집
 - SSG.COM의 같은 품번·색상·90사이즈 상품 3건 가격 비교
-- 다음 작업: 하루 간격 가격 갱신과 관측 이력 누적
+- 고정 상품의 일간 갱신·관측 이력 저장 기능 구현
 
 [마일스톤](https://github.com/editaahn/kidswear-price-alert/milestones) · [진행 중인 작업](https://github.com/editaahn/kidswear-price-alert/issues) · [자동 검사](https://github.com/editaahn/kidswear-price-alert/actions)
 
@@ -30,6 +30,14 @@ python3 scripts/collect_happyland.py --stage refresh --output data/run
 ```
 
 결과는 `data/run`에 저장됩니다.
+
+## 일간 갱신
+
+```sh
+python3 scripts/daily_history.py run
+```
+
+[관측 이력 사용법](docs/DAILY_OBSERVATIONS.md)
 
 ## 관련 자료
 
