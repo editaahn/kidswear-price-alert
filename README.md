@@ -4,6 +4,8 @@
 
 **현재 단계:** 압소바 기준 상품 20개 수집과 SSG.COM의 같은 품번·색상·90사이즈 3건 비교를 검증했습니다. 사용자용 앱과 정기 알림은 아직 없습니다.
 
+[개발 마일스톤](https://github.com/editaahn/kidswear-price-alert/milestones) · [할 일과 진행 상황](https://github.com/editaahn/kidswear-price-alert/issues) · [자동 검사](https://github.com/editaahn/kidswear-price-alert/actions)
+
 ## 마일스톤
 
 | 단계 | 상태 | 완료 기준 |
