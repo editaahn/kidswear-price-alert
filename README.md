@@ -1,62 +1,27 @@
 # Kidswear Price Alert
 
-브랜드·사이즈·가격 조건에 맞는 아동복을 찾고, 같은 상품의 판매처별 가격을 비교하는 PoC입니다.
+브랜드·사이즈·가격 조건에 맞는 아동복을 찾고, 같은 상품의 판매처별 가격을 비교하는 프로젝트입니다.
 
-**현재 단계:** 압소바 기준 상품 20개 수집과 SSG.COM의 같은 품번·색상·90사이즈 3건 비교를 검증했습니다. 사용자용 앱과 정기 알림은 아직 없습니다.
+## 진행 상황
 
-[개발 마일스톤](https://github.com/editaahn/kidswear-price-alert/milestones) · [할 일과 진행 상황](https://github.com/editaahn/kidswear-price-alert/issues) · [자동 검사](https://github.com/editaahn/kidswear-price-alert/actions)
+- 해피랜드몰 압소바 상품 20개 기준 정보 수집
+- SSG.COM의 같은 품번·색상·90사이즈 상품 3건 가격 비교
+- 다음 작업: 하루 간격 가격 갱신과 관측 이력 누적
 
-## 마일스톤
+[마일스톤](https://github.com/editaahn/kidswear-price-alert/milestones) · [진행 중인 작업](https://github.com/editaahn/kidswear-price-alert/issues) · [자동 검사](https://github.com/editaahn/kidswear-price-alert/actions)
 
-| 단계 | 상태 | 완료 기준 |
-|---|---|---|
-| M1. 재현 가능한 프로젝트 정리 | 완료 | 수집 코드, 과거 관측 샘플, 오프라인 검증, 로드맵 공개 |
-| M2. 가격 갱신 안정성 | 다음 작업 | 공식몰 20개를 하루 간격 3회 관측하고 누락·실패·가격/옵션 변화 기록 |
-| M3. 외부 판매처 매칭 확대 | 예정 | 기준 상품 20개 중 10개 이상을 한 외부 플랫폼의 정확한 품번·색상·사이즈에 연결 |
-| M4. 조건별 알림 엔진 | 예정 | 가격·90사이즈·신선도 조건 판정, 중복 알림 방지, 재현 가능한 검증 |
-| M5. 사용자용 MVP | 예정 | 관심 조건 등록 → 비교 목록 → 출처 이동 → 알림 이력 화면 완성 |
-| M6. 운영 검증·확장 결정 | 예정 | 소수 사용자 테스트, 갱신 비용·누락률 평가 후 모이몰른/추가 판매처 확대 결정 |
+## 빠른 시작
 
-자세한 작업과 통과 기준: [ROADMAP](docs/ROADMAP.md). 외부 수집 방식의 정책·이용 조건 확인은 M3의 선행 조건이며, 현재 확정된 것으로 취급하지 않습니다.
-
-## 지금까지 확인한 것
-
-2026-12-09~10 사용자 Mac에서 수행한 PoC 결과입니다.
-
-- 해피랜드몰 압소바 20개: 상품명·품번·정가·판매가·소재·색상·치수 추출.
-- 90사이즈: 선택 가능 표시 11개, 품절 표시 1개, 옵션 미제공 8개.
-- 같은 20개 재조회: 약 3분 23초, 동일 세션에서 가격·옵션 표시 변화 없음.
-- SSG.COM: 3개 품번의 같은 색상·90사이즈를 브라우저에서 선택하고 총 상품금액 확인.
-- 모델번호가 상품명과 다른 후보, 두 벌 묶음은 자동 비교에서 제외.
-
-하루 간격 안정성, 전체 판매처 최저가, 결제 가능 재고, 상업적 재사용 권한은 검증하지 않았습니다. SSG 확인은 앱 내 브라우저로 수행했으며 실제 HTTP User-Agent가 `ChatGPT-User`였는지는 확인하지 않았습니다. robots.txt의 허용 표기는 데이터 저장·재사용 전반의 권한 부여로 해석하지 않습니다.
-
-## 과거 가격 비교 샘플
-
-2026-12-10 14:21~14:24 KST 관측. 현재 가격이 아닙니다. 일반 지역 배송비는 두 사이트 모두 무료로 표시됐습니다.
-
-| 품번 | 동일 옵션 | 공식몰 판매가 | SSG 옵션 선택 후 표시금액 | 차이 |
-|---|---|---:|---:|---:|
-| AB2672SE05 | 라이트블루 · 90 | 135,200원 | 114,920원 | 20,280원 |
-| AB2671ON02 | 브라운 · 90 | 62,300원 | 61,940원 | 360원 |
-| AB2672SE11 | 라이트블루 · 90 | 143,200원 | 121,720원 | 21,480원 |
-
-[샘플 데이터](samples/comparison.json)에는 관측 시각과 출처 URL을 포함합니다. 쿠폰·카드·회원 혜택을 모두 비교하거나 결제한 결과는 아닙니다.
-
-## 실행
-
-Python 3.11 이상. 추가 Python 패키지는 필요 없습니다.
-
-### 네트워크 없이 검증
+Python 3.11 이상에서 실행합니다.
 
 ```sh
 python3 -m unittest discover -s tests -v
 python3 scripts/compare_snapshots.py samples/comparison.json
 ```
 
-### 공식몰 소량 수집 (Mac)
+## 로컬 수집
 
-정책 파일을 확인한 뒤 공개 홈페이지에서 압소바 상품을 최대 20개 발견합니다. 먼저 2개를 확인하고 나머지를 수집하는 단계입니다.
+Mac의 기본 curl을 사용합니다. 먼저 상품 2개를 확인한 뒤 최대 20개를 저장하고 재조회합니다.
 
 ```sh
 python3 scripts/collect_happyland.py --stage pilot --output data/run
@@ -64,17 +29,10 @@ python3 scripts/collect_happyland.py --stage collect --output data/run
 python3 scripts/collect_happyland.py --stage refresh --output data/run
 ```
 
-Mac 기본 `/usr/bin/curl`을 사용하며 TLS 검증을 유지합니다. 순차 요청, 최소 10초 간격, 자동 재시도 없음, 200 이외 응답·리다이렉트·필수값 파싱 실패 시 중단합니다. 같은 폴더의 완료된 항목은 건너뜁니다. **같은 폴더의 `refresh`를 다시 실행해도 새 관측이 추가되지 않습니다.** 하루별 독립 실행과 이력 누적은 M2에서 구현할 항목입니다.
+결과는 `data/run`에 저장됩니다.
 
-수집 결과와 원문은 `data/`에 저장되며 Git에서 제외합니다. 로그인·장바구니·주문·비공개 API는 호출하지 않습니다. SSG 자동 수집기는 포함하지 않습니다.
+## 관련 자료
 
-## 폴더
-
-- `scripts/collect_happyland.py`: 기존 로컬 PoC 수집기
-- `scripts/compare_snapshots.py`: 저장된 비교 관측값 검증·차이 계산
-- `samples/comparison.json`: 사실 정보만 추린 3건의 과거 관측 샘플
-- `tests/`: 직접 작성한 합성 HTML 기반 테스트; 실제 사이트 요청 없음
-- `docs/ROADMAP.md`: 단계별 작업·완료 기준
-- `docs/DATA_MODEL.md`: 상품·옵션·판매처·관측값 구분
-
-수집한 쇼핑몰 HTML·이미지·상세 설명, 개인 로컬 경로, 인증 정보는 이 저장소에 게시하지 않습니다. 현 수집기는 실험용이며 전체 카탈로그나 상시 서비스용 구현이 아닙니다.
+- [개발 로드맵](docs/ROADMAP.md)
+- [데이터 모델](docs/DATA_MODEL.md)
+- [2026-12-10 가격 비교 샘플](samples/comparison.json)
