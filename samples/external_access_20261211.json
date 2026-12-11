@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-11T13:58:38.463694+00:00",
+  "execution_environment": "macOS-26.6.2-arm64-arm-64bit",
+  "transport": "local Mac /usr/bin/curl, verified TLS",
+  "mode": "cached_response_replay",
+  "user_agent": "KidswearPoC-Diagnostic/1.0",
+  "candidate_count": 55,
+  "platform_count": 12,
+  "enabled_daily_source_count": 0,
+  "sources": [
+    {
+      "platform": "옥션",
+      "candidate_count": 10,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://itempage3.auction.co.kr/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:32 GMT",
+        "challenge": true,
+        "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+        "bytes": 2676
+      },
+      "tested_product_url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F683812442",
+      "product_response": {
+        "http_status": 403,
+        "response_date": "Fri, 11 Dec 2026 13:56:42 GMT",
+        "challenge": true,
+        "sha256": "f53aba39de4f0a73f8e27d52ad6a1f0730860ac9c912802fb43695a5b211dda2",
+        "bytes": 19444
+      },
+      "status": "access_restricted",
+      "reason": "Product response requires a separate successful option and terms check"
+    },
+    {
+      "platform": "G마켓",
+      "candidate_count": 10,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://item.gmarket.co.kr/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:32 GMT",
+        "challenge": true,
+        "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+        "bytes": 2676
+      },
+      "tested_product_url": "https://item.gmarket.co.kr/Item?goodscode=4904022370",
+      "product_response": {
+        "http_status": 403,
+        "response_date": "Fri, 11 Dec 2026 13:56:42 GMT",
+        "challenge": true,
+        "sha256": "5e8780e720a0227a45fad6cf0e44fc904e3032de37a0a6e3e549f536be92f338",
+        "bytes": 17259
+      },
+      "status": "access_restricted",
+      "reason": "Product response requires a separate successful option and terms check"
+    },
+    {
+      "platform": "11번가",
+      "candidate_count": 5,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.11st.co.kr/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:32 GMT",
+        "challenge": false,
+        "sha256": "2355493a8fb254e98f5abc90a9c3c8df9f56a52184b657c0916ecfa52bfef473",
+        "bytes": 995
+      },
+      "tested_product_url": "https://www.11st.co.kr/products/9751556449",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "롯데ON",
+      "candidate_count": 7,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.lotteon.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Thu, 10 Dec 2026 18:22:05 GMT",
+        "challenge": false,
+        "sha256": "0ae313d1ee1e68191ed4d973a69ef2ac57dce65fd8118d61d7dd5c81c9e27272",
+        "bytes": 4262
+      },
+      "tested_product_url": "https://www.lotteon.com/p/product/productDetail?pdNo=LO2814841894",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "홈&쇼핑",
+      "candidate_count": 2,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.hnsmall.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:32 GMT",
+        "challenge": false,
+        "sha256": "0186c17a7bbf7ee3eab9e445b5a764cf0238020ec5cb75e0607db6ad134a3fd7",
+        "bytes": 688
+      },
+      "tested_product_url": "https://www.hnsmall.com/goods/85143244",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "SSG.COM",
+      "candidate_count": 5,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "status": "policy_restricted",
+      "reason": "Previously verified explicit scraping prohibition",
+      "evidence_url": "https://www.ssg.com/"
+    },
+    {
+      "platform": "신세계몰",
+      "candidate_count": 5,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "status": "policy_restricted",
+      "reason": "Previously verified explicit scraping prohibition",
+      "evidence_url": "https://www.ssg.com/"
+    },
+    {
+      "platform": "이마트몰",
+      "candidate_count": 5,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "status": "policy_restricted",
+      "reason": "Previously verified explicit scraping prohibition",
+      "evidence_url": "https://www.ssg.com/"
+    },
+    {
+      "platform": "롯데백화점",
+      "candidate_count": 1,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.lotteon.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Thu, 10 Dec 2026 18:22:05 GMT",
+        "challenge": false,
+        "sha256": "0ae313d1ee1e68191ed4d973a69ef2ac57dce65fd8118d61d7dd5c81c9e27272",
+        "bytes": 4262
+      },
+      "tested_product_url": "https://www.lotteon.com/p/product/productDetail?pdNo=LE1222324503",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "GS SHOP",
+      "candidate_count": 3,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.gsshop.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 10:53:40 GMT",
+        "challenge": false,
+        "sha256": "0ca19e092c1c4900b5f44232a0391f6884ab3a7cd7e19bb5974952602f0f6597",
+        "bytes": 2599
+      },
+      "tested_product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1134641209",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "현대Hmall",
+      "candidate_count": 1,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.hmall.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:42 GMT",
+        "challenge": false,
+        "sha256": "7c309d398be7b2167493d25a4a5a040fdc09b9469be60123b413dded75756eb7",
+        "bytes": 852
+      },
+      "tested_product_url": "https://www.hmall.com/",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    },
+    {
+      "platform": "주식회사 신세계라이브쇼핑",
+      "candidate_count": 1,
+      "scheduled": false,
+      "option_match_status": "unverified",
+      "stock_state": "unknown",
+      "robots_url": "https://www.shinsegaetvshopping.com/robots.txt",
+      "robots_response": {
+        "http_status": 200,
+        "response_date": "Fri, 11 Dec 2026 13:56:32 GMT",
+        "challenge": false,
+        "sha256": "be66748ab11aac62915eb8be7880599385c18fe6ff8fbbd58cad7b49a6f83b16",
+        "bytes": 1042
+      },
+      "tested_product_url": "https://www.shinsegaetvshopping.com/",
+      "status": "robots_disallowed",
+      "reason": "No permission for the declared collector user-agent"
+    }
+  ]
+}
