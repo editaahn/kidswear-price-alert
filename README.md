@@ -7,7 +7,7 @@
 - 해피랜드몰 압소바 상품 20개 기준 정보 수집
 - SSG.COM의 같은 품번·색상·90사이즈 상품 3건 가격 비교
 - 고정 상품의 일간 갱신·관측 이력 저장 기능 구현
-- 외부 매칭 대상 10개 선정·후보 검토 기능 구현
+- 다나와 MCP로 기존 상품 11개 연결·판매처 가격 55건 비교
 
 [마일스톤](https://github.com/editaahn/kidswear-price-alert/milestones) · [진행 중인 작업](https://github.com/editaahn/kidswear-price-alert/issues) · [자동 검사](https://github.com/editaahn/kidswear-price-alert/actions)
 
@@ -45,5 +45,6 @@ python3 scripts/daily_history.py run
 - [개발 로드맵](docs/ROADMAP.md)
 - [데이터 모델](docs/DATA_MODEL.md)
 - [2026-12-10 가격 비교 샘플](samples/comparison.json)
+- [다나와 판매처 가격 비교](docs/M3_DANAWA.md)
 - [외부 상품 매칭 사용법](docs/MATCHING.md)
 - [공식 데이터 경로 확인 결과](docs/DATA_SOURCES.md)

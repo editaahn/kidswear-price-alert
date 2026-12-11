@@ -14,3 +14,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validate historical samples
         run: python scripts/compare_snapshots.py samples/comparison.json
+      - name: Validate Danawa comparison and render offline
+        run: python scripts/compare_danawa.py samples/danawa_comparison_20261211.json --from-report --output data/danawa-preview

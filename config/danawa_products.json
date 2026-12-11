@@ -1,0 +1,112 @@
+[
+  {
+    "sku": "AB2672SE05",
+    "brand": "압소바",
+    "danawa_product_id": "124278566",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b64f56f057d99fcab7b2349c3&pcode=124278566",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001137",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2671ON02",
+    "brand": "압소바",
+    "danawa_product_id": "124242569",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b64f8572d0218c2085d1cde28&pcode=124242569",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001392",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672SE11",
+    "brand": "압소바",
+    "danawa_product_id": "124014295",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b64fdcdbfe41c65627c2f5538&pcode=124014295",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001388",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672SE04",
+    "brand": "압소바",
+    "danawa_product_id": "124053433",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b650dba169454d09f2c781577&pcode=124053433",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000000920",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672LW01",
+    "brand": "압소바",
+    "danawa_product_id": "124246830",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b6523394d9e594a47855917d6&pcode=124246830",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001036",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672TM01",
+    "brand": "압소바",
+    "danawa_product_id": "124066353",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b6526fc64a7bb1cf33efaa1f1&pcode=124066353",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000000939",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672OW02",
+    "brand": "압소바",
+    "danawa_product_id": "124055393",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b652a0164bcec68a02eba5b5e&pcode=124055393",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000000970",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672SE14",
+    "brand": "압소바",
+    "danawa_product_id": "124048087",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b652d62f65fd0e0648ee64eb1&pcode=124048087",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000000921",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672SE13",
+    "brand": "압소바",
+    "danawa_product_id": "124239977",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b6539bdef87f4efca2df6ce5a&pcode=124239977",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000000940",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB2672OW03",
+    "brand": "압소바",
+    "danawa_product_id": "124229445",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b653eb06c68a4c303f1cbc300&pcode=124229445",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001035",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  },
+  {
+    "sku": "AB26D1TU04",
+    "brand": "압소바",
+    "danawa_product_id": "124036616",
+    "source_url": "https://prod.danawa.com/info/?rid=req-10046b1b6542e2550d87d522eec93553&pcode=124036616",
+    "official_url": "https://www.happylandmall.com/goods/goods_view.php?goodsNo=1000001081",
+    "match_scope": "exact_brand_model",
+    "options_verified": false,
+    "automatic_refresh_enabled": false
+  }
+]
